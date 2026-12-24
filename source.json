@@ -1,0 +1,40 @@
+{
+  "name": "SiberTV",
+  "identifier": "com.mavi.sibertv.source",
+  "subtitle": "Canli TV, film ve dizi - tek uygulamada",
+  "iconURL": "https://raw.githubusercontent.com/salihkahveci090/sibertv-source/main/icon.png",
+  "website": "https://siberdeyiz.com",
+  "tintColor": "#f43f5e",
+  "apps": [
+    {
+      "name": "SiberTV",
+      "bundleIdentifier": "com.mavi.sibertvnative",
+      "developerName": "SiberTV",
+      "subtitle": "Canli TV, film ve dizi - tek uygulamada",
+      "localizedDescription": "SiberTV - Canli TV, film ve dizi tek uygulamada.\n\n- Canli TV kanallari, genis film ve dizi arsivi\n- Kategoriler, tum kutuphanede arama ve favoriler\n- Kaldigin yerden devam; dizilerde sezon/bolum duzeni ve siradaki bolum otomatik oynatma\n- TV rehberi (EPG): simdi/sirada oynayan program\n- Altyazi ve ses izi (dublaj) secimi, altyazi senkronu, oynatma hizi, AirPlay\n- Coklu profil ve cocuk kilidi (18+ PIN)\n- Indirip cevrimdisi izleme\n- Dahili engel asma (DoH + proxy)\n- Reklamsiz, hizli ve sade arayuz; telefon ve tablet uyumlu",
+      "iconURL": "https://raw.githubusercontent.com/salihkahveci090/sibertv-source/main/icon.png",
+      "tintColor": "#f43f5e",
+      "category": "entertainment",
+      "version": "1.0.4",
+      "versionDate": "2026-12-24",
+      "versionDescription": "Cihaz (HWID) hakki her acilista denetlenir. Indirilenler giris yapmadan ve internetsiz izlenebilir.",
+      "downloadURL": "https://raw.githubusercontent.com/salihkahveci090/sibertv-source/main/ipa/SiberTV-1.0.4.ipa",
+      "size": 17328236,
+      "minOSVersion": "16.0",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versions": [
+        {
+          "version": "1.0.4",
+          "date": "2026-12-24",
+          "localizedDescription": "Cihaz (HWID) hakki her acilista denetlenir. Indirilenler giris yapmadan ve internetsiz izlenebilir.",
+          "downloadURL": "https://raw.githubusercontent.com/salihkahveci090/sibertv-source/main/ipa/SiberTV-1.0.4.ipa",
+          "size": 17328236,
+          "minOSVersion": "16.0"
+        }
+      ]
+    }
+  ]
+}
