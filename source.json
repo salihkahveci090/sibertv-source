@@ -15,17 +15,25 @@
       "iconURL": "https://raw.githubusercontent.com/salihkahveci090/sibertv-source/main/icon.png",
       "tintColor": "#f43f5e",
       "category": "entertainment",
-      "version": "1.0.4",
-      "versionDate": "2026-12-24",
-      "versionDescription": "Cihaz (HWID) hakki her acilista denetlenir. Indirilenler giris yapmadan ve internetsiz izlenebilir.",
-      "downloadURL": "https://raw.githubusercontent.com/salihkahveci090/sibertv-source/main/ipa/SiberTV-1.0.4.ipa",
-      "size": 17328236,
+      "version": "1.0.5",
+      "versionDate": "2026-12-25",
+      "versionDescription": "Oynatirken kaydirarak hizli kanal degistirme ve son izlenen kanallar. Cihaz hakki silip kurunca harcanmaz. Mac basliklari Turkce, indirilenlerde oynat dugmesi sagda.",
+      "downloadURL": "https://raw.githubusercontent.com/salihkahveci090/sibertv-source/main/ipa/SiberTV-1.0.5.ipa",
+      "size": 17367358,
       "minOSVersion": "16.0",
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
       },
       "versions": [
+        {
+          "version": "1.0.5",
+          "date": "2026-12-25",
+          "localizedDescription": "Oynatirken kaydirarak hizli kanal degistirme ve son izlenen kanallar. Cihaz hakki silip kurunca harcanmaz. Mac basliklari Turkce, indirilenlerde oynat dugmesi sagda.",
+          "downloadURL": "https://raw.githubusercontent.com/salihkahveci090/sibertv-source/main/ipa/SiberTV-1.0.5.ipa",
+          "size": 17367358,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "1.0.4",
           "date": "2026-12-24",
