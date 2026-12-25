@@ -33,14 +33,6 @@
           "downloadURL": "https://raw.githubusercontent.com/salihkahveci090/sibertv-source/main/ipa/SiberTV-1.0.5.ipa",
           "size": 17367358,
           "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.4",
-          "date": "2026-12-24",
-          "localizedDescription": "Cihaz (HWID) hakki her acilista denetlenir. Indirilenler giris yapmadan ve internetsiz izlenebilir.",
-          "downloadURL": "https://raw.githubusercontent.com/salihkahveci090/sibertv-source/main/ipa/SiberTV-1.0.4.ipa",
-          "size": 17328236,
-          "minOSVersion": "16.0"
         }
       ]
     }
